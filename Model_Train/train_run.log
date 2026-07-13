@@ -1,0 +1,6 @@
+2026-07-09 14:35:15 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:35:15 [INFO] RadarInCabin: STARTING IN-CABIN mmWAVE RADAR OCCUPANCY MODEL TRAINING
+2026-07-09 14:35:15 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:35:23 [INFO] RadarInCabin: Class distribution plot saved to /home/msram/Downloads/Radar-6844/Model_Train/results/class_distribution.png
+2026-07-09 14:35:24 [INFO] RadarInCabin: Correlation heatmap saved to /home/msram/Downloads/Radar-6844/Model_Train/results/correlation_heatmap.png
+Fitting 3 folds for each of 8 candidates, totalling 24 fits

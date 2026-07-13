@@ -1,0 +1,71 @@
+2026-07-09 12:56:06 [INFO] RadarInCabin: ==========================================================
+2026-07-09 12:56:06 [INFO] RadarInCabin: STARTING IN-CABIN mmWAVE RADAR OCCUPANCY MODEL TRAINING
+2026-07-09 12:56:06 [INFO] RadarInCabin: ==========================================================
+2026-07-09 12:56:12 [INFO] RadarInCabin: Class distribution plot saved to /home/msram/Downloads/Radar-6844/Model_Train/results/class_distribution.png
+2026-07-09 12:56:13 [INFO] RadarInCabin: Correlation heatmap saved to /home/msram/Downloads/Radar-6844/Model_Train/results/correlation_heatmap.png
+2026-07-09 12:58:14 [INFO] RadarInCabin: ==========================================================
+2026-07-09 12:58:14 [INFO] RadarInCabin: STARTING IN-CABIN mmWAVE RADAR OCCUPANCY MODEL TRAINING
+2026-07-09 12:58:14 [INFO] RadarInCabin: ==========================================================
+2026-07-09 12:58:21 [INFO] RadarInCabin: Class distribution plot saved to /home/msram/Downloads/Radar-6844/Model_Train/results/class_distribution.png
+2026-07-09 12:58:23 [INFO] RadarInCabin: Correlation heatmap saved to /home/msram/Downloads/Radar-6844/Model_Train/results/correlation_heatmap.png
+2026-07-09 14:08:21 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:08:21 [INFO] RadarInCabin: STARTING IN-CABIN mmWAVE RADAR OCCUPANCY MODEL TRAINING
+2026-07-09 14:08:21 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:08:27 [INFO] RadarInCabin: Class distribution plot saved to /home/msram/Downloads/Radar-6844/Model_Train/results/class_distribution.png
+2026-07-09 14:08:28 [INFO] RadarInCabin: Correlation heatmap saved to /home/msram/Downloads/Radar-6844/Model_Train/results/correlation_heatmap.png
+2026-07-09 14:17:36 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:17:36 [INFO] RadarInCabin: STARTING IN-CABIN mmWAVE RADAR OCCUPANCY MODEL TRAINING
+2026-07-09 14:17:36 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:17:41 [INFO] RadarInCabin: Class distribution plot saved to /home/msram/Downloads/Radar-6844/Model_Train/results/class_distribution.png
+2026-07-09 14:17:42 [INFO] RadarInCabin: Correlation heatmap saved to /home/msram/Downloads/Radar-6844/Model_Train/results/correlation_heatmap.png
+2026-07-09 14:21:12 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:21:12 [INFO] RadarInCabin: STARTING IN-CABIN mmWAVE RADAR OCCUPANCY MODEL TRAINING
+2026-07-09 14:21:12 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:21:28 [INFO] RadarInCabin: Class distribution plot saved to /home/msram/Downloads/Radar-6844/Model_Train/results/class_distribution.png
+2026-07-09 14:21:34 [INFO] RadarInCabin: Correlation heatmap saved to /home/msram/Downloads/Radar-6844/Model_Train/results/correlation_heatmap.png
+2026-07-09 14:28:28 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:28:28 [INFO] RadarInCabin: STARTING IN-CABIN mmWAVE RADAR OCCUPANCY MODEL TRAINING
+2026-07-09 14:28:28 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:28:33 [INFO] RadarInCabin: Class distribution plot saved to /home/msram/Downloads/Radar-6844/Model_Train/results/class_distribution.png
+2026-07-09 14:28:34 [INFO] RadarInCabin: Correlation heatmap saved to /home/msram/Downloads/Radar-6844/Model_Train/results/correlation_heatmap.png
+2026-07-09 14:30:45 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:30:45 [INFO] RadarInCabin: STARTING IN-CABIN mmWAVE RADAR OCCUPANCY MODEL TRAINING
+2026-07-09 14:30:45 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:30:55 [INFO] RadarInCabin: Class distribution plot saved to /home/msram/Downloads/Radar-6844/Model_Train/results/class_distribution.png
+2026-07-09 14:31:00 [INFO] RadarInCabin: Correlation heatmap saved to /home/msram/Downloads/Radar-6844/Model_Train/results/correlation_heatmap.png
+2026-07-09 14:35:15 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:35:15 [INFO] RadarInCabin: STARTING IN-CABIN mmWAVE RADAR OCCUPANCY MODEL TRAINING
+2026-07-09 14:35:15 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:35:23 [INFO] RadarInCabin: Class distribution plot saved to /home/msram/Downloads/Radar-6844/Model_Train/results/class_distribution.png
+2026-07-09 14:35:24 [INFO] RadarInCabin: Correlation heatmap saved to /home/msram/Downloads/Radar-6844/Model_Train/results/correlation_heatmap.png
+2026-07-09 14:43:51 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:43:51 [INFO] RadarInCabin: STARTING IN-CABIN mmWAVE RADAR OCCUPANCY MODEL TRAINING
+2026-07-09 14:43:51 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:44:05 [INFO] RadarInCabin: Class distribution plot saved to /home/msram/Downloads/Radar-6844/Model_Train/results/class_distribution.png
+2026-07-09 14:44:06 [INFO] RadarInCabin: Correlation heatmap saved to /home/msram/Downloads/Radar-6844/Model_Train/results/correlation_heatmap.png
+2026-07-09 14:50:47 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:50:47 [INFO] RadarInCabin: STARTING IN-CABIN mmWAVE RADAR OCCUPANCY MODEL TRAINING
+2026-07-09 14:50:47 [INFO] RadarInCabin: ==========================================================
+2026-07-09 14:50:55 [INFO] RadarInCabin: Class distribution plot saved to /home/msram/Downloads/Radar-6844/Model_Train/results/class_distribution.png
+2026-07-09 14:50:56 [INFO] RadarInCabin: Correlation heatmap saved to /home/msram/Downloads/Radar-6844/Model_Train/results/correlation_heatmap.png
+2026-07-09 15:19:58 [INFO] RadarInCabin: ==========================================================
+2026-07-09 15:19:58 [INFO] RadarInCabin: STARTING IN-CABIN mmWAVE RADAR OCCUPANCY MODEL TRAINING
+2026-07-09 15:19:58 [INFO] RadarInCabin: ==========================================================
+2026-07-09 15:20:03 [INFO] RadarInCabin: Class distribution plot saved to /home/msram/Downloads/Radar-6844/Model_Train/results/class_distribution.png
+2026-07-09 15:20:04 [INFO] RadarInCabin: Correlation heatmap saved to /home/msram/Downloads/Radar-6844/Model_Train/results/correlation_heatmap.png
+2026-07-09 15:23:54 [INFO] RadarInCabin: ==========================================================
+2026-07-09 15:23:54 [INFO] RadarInCabin: STARTING IN-CABIN mmWAVE RADAR OCCUPANCY MODEL TRAINING
+2026-07-09 15:23:54 [INFO] RadarInCabin: ==========================================================
+2026-07-09 15:23:58 [INFO] RadarInCabin: Class distribution plot saved to /home/msram/Downloads/Radar-6844/Model_Train/results/class_distribution.png
+2026-07-09 15:23:59 [INFO] RadarInCabin: Correlation heatmap saved to /home/msram/Downloads/Radar-6844/Model_Train/results/correlation_heatmap.png
+2026-07-09 15:25:13 [INFO] RadarInCabin: Final Stacking Ensemble model saved to /home/msram/Downloads/Radar-6844/Model_Train/models/trained_model.pkl
+2026-07-09 15:25:15 [INFO] RadarInCabin: ==========================================================
+2026-07-09 15:25:15 [INFO] RadarInCabin: PIPELINE COMPLETE! FINAL TEST ACCURACY: 100.00%
+2026-07-09 15:25:15 [INFO] RadarInCabin: Model Artifacts:   /home/msram/Downloads/Radar-6844/Model_Train/models
+2026-07-09 15:25:15 [INFO] RadarInCabin: Evaluation Plots:  /home/msram/Downloads/Radar-6844/Model_Train/results
+2026-07-09 15:25:15 [INFO] RadarInCabin: Log File:          /home/msram/Downloads/Radar-6844/Model_Train/logs/training.log
+2026-07-09 15:25:15 [INFO] RadarInCabin: ==========================================================
+2026-07-09 15:26:19 [INFO] RadarInCabin: Reading raw point cloud data from: /home/msram/Downloads/Radar-6844/Dataset/Empty_Cabin.csv
+2026-07-09 15:26:19 [INFO] RadarInCabin: Extracting frame-level features...
+2026-07-09 15:26:20 [INFO] RadarInCabin: Running stacking ensemble predictions across 294 frames...
+2026-07-09 15:26:20 [INFO] RadarInCabin: Predictions saved to /home/msram/Downloads/Radar-6844/Model_Train/results/sample_predictions.csv

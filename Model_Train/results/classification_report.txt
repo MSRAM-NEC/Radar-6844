@@ -1,0 +1,16 @@
+==================================================
+IN-CABIN mmWAVE RADAR OCCUPANCY CLASSIFICATION
+==================================================
+
+                precision    recall  f1-score   support
+
+        Driver     1.0000    1.0000    1.0000        94
+   Driver Rear     1.0000    1.0000    1.0000        91
+   Empty Cabin     1.0000    1.0000    1.0000        44
+   Middle Seat     1.0000    1.0000    1.0000        92
+Passenger Rear     1.0000    1.0000    1.0000        94
+Passenger Seat     1.0000    1.0000    1.0000        89
+
+      accuracy                         1.0000       504
+     macro avg     1.0000    1.0000    1.0000       504
+  weighted avg     1.0000    1.0000    1.0000       504
